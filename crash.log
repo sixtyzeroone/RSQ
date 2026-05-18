@@ -1,0 +1,56 @@
+Fatal Python error: Aborted
+
+Thread 0x00007fa70f0826c0 (most recent call first):
+  File "/usr/lib/python3.10/socket.py", line 293 in accept
+  File "/root/lazyframework/modules/payloads/reverse/reverse_tcp.py", line 1305 in start
+  File "/root/lazyframework/modules/payloads/reverse/reverse_tcp.py", line 1532 in run
+  File "/root/lazyframework/bin/console.py", line 387 in run
+  File "/root/lazyframework/core/module_runner.py", line 116 in run
+
+Current thread 0x00007fa7379dec40 (most recent call first):
+  File "/root/lazyframework/gui.py", line 4875 in run_gui
+  File "/root/lazyframework/gui.py", line 4879 in <module>
+
+Extension modules: PyQt6.QtCore, PyQt6.QtGui, PyQt6.QtWidgets, PyQt6.QtNetwork, PyQt6.QtPrintSupport, PyQt6.QtWebChannel, PyQt6.QtWebEngineCore, PyQt6.QtWebEngineWidgets, _brotli, backports.zstd._zstd, charset_normalizer.md, simplejson._speedups, requests.packages.charset_normalizer.md, requests.packages.chardet.md (total: 14)
+Fatal Python error: Aborted
+
+Thread 0x00007f5e48c0a6c0 (most recent call first):
+  File "/usr/lib/python3.10/socket.py", line 293 in accept
+  File "/root/lazyframework/modules/payloads/reverse/reverse_tcp.py", line 1305 in start
+  File "/root/lazyframework/modules/payloads/reverse/reverse_tcp.py", line 1532 in run
+  File "/root/lazyframework/bin/console.py", line 387 in run
+  File "/root/lazyframework/core/module_runner.py", line 116 in run
+
+Current thread 0x00007f5e6c4e6c40 (most recent call first):
+  File "/root/lazyframework/gui.py", line 4875 in run_gui
+  File "/root/lazyframework/gui.py", line 4879 in <module>
+
+Extension modules: PyQt6.QtCore, PyQt6.QtGui, PyQt6.QtWidgets, PyQt6.QtNetwork, PyQt6.QtPrintSupport, PyQt6.QtWebChannel, PyQt6.QtWebEngineCore, PyQt6.QtWebEngineWidgets, _brotli, backports.zstd._zstd, charset_normalizer.md, simplejson._speedups, requests.packages.charset_normalizer.md, requests.packages.chardet.md (total: 14)
+Fatal Python error: Aborted
+
+Thread 0x00007f2825f0b6c0 (most recent call first):
+  File "/usr/lib/python3.10/socket.py", line 293 in accept
+  File "/root/lazyframework/modules/payloads/reverse/reverse_tcp.py", line 1305 in start
+  File "/root/lazyframework/modules/payloads/reverse/reverse_tcp.py", line 1532 in run
+  File "/root/lazyframework/bin/console.py", line 387 in run
+  File "/root/lazyframework/core/module_runner.py", line 116 in run
+
+Current thread 0x00007f284a783c40 (most recent call first):
+  File "/root/lazyframework/gui.py", line 4875 in run_gui
+  File "/root/lazyframework/gui.py", line 4879 in <module>
+
+Extension modules: PyQt6.QtCore, PyQt6.QtGui, PyQt6.QtWidgets, PyQt6.QtNetwork, PyQt6.QtPrintSupport, PyQt6.QtWebChannel, PyQt6.QtWebEngineCore, PyQt6.QtWebEngineWidgets, _brotli, backports.zstd._zstd, charset_normalizer.md, simplejson._speedups, requests.packages.charset_normalizer.md, requests.packages.chardet.md (total: 14)
+Fatal Python error: Aborted
+
+Thread 0x00007fe779f326c0 (most recent call first):
+  File "/usr/lib/python3.10/socket.py", line 293 in accept
+  File "/root/lazyframework/modules/payloads/reverse/reverse_tcp.py", line 1305 in start
+  File "/root/lazyframework/modules/payloads/reverse/reverse_tcp.py", line 1532 in run
+  File "/root/lazyframework/bin/console.py", line 387 in run
+  File "/root/lazyframework/core/module_runner.py", line 116 in run
+
+Current thread 0x00007fe79e784c40 (most recent call first):
+  File "/root/lazyframework/gui.py", line 4875 in run_gui
+  File "/root/lazyframework/gui.py", line 4879 in <module>
+
+Extension modules: PyQt6.QtCore, PyQt6.QtGui, PyQt6.QtWidgets, PyQt6.QtNetwork, PyQt6.QtPrintSupport, PyQt6.QtWebChannel, PyQt6.QtWebEngineCore, PyQt6.QtWebEngineWidgets, _brotli, backports.zstd._zstd, charset_normalizer.md, simplejson._speedups, requests.packages.charset_normalizer.md, requests.packages.chardet.md (total: 14)
